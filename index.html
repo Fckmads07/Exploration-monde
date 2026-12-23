@@ -2,13 +2,14 @@
 <html lang="fr">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a1030" />
     <link rel="icon" href="./logo.webp" type="image/webp" />
     <title>Explore le Monde</title>
-    <meta name="description" content="Une page de voyage autour d'un globe 3D, avec le vrai jour et la vraie nuit.">
+    <meta name="description" content="Un globe de verre pour visiter tous les pays, sous leur vrai ciel, à leur vraie heure.">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Explore le Monde">
-    <meta property="og:description" content="Une page de voyage autour d'un globe 3D, avec le vrai jour et la vraie nuit.">
+    <meta property="og:description" content="Un globe de verre pour visiter tous les pays, sous leur vrai ciel, à leur vraie heure.">
     <meta property="og:url" content="https://fckmads07.github.io/Exploration-monde/">
     <meta property="og:image" content="https://fckmads07.github.io/Exploration-monde/capture.jpg">
     <meta property="og:image:width" content="1350">
@@ -17,88 +18,10 @@
     <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-    <script src="globe.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap" rel="stylesheet" />
   </head>
-
   <body>
-    <header id="accueil">
-      <p class="marque">Explore le Monde</p>
-      <nav>
-        <a href="#accueil">Accueil</a>
-        <a href="#destinations">Destinations</a>
-        <a href="#destinations">Offres</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
-
-    <main>
-      <section class="hero">
-        <div class="hero-texte">
-          <h1>Découvrez les plus beaux endroits de la planète</h1>
-          <p>
-            Des plages paradisiaques, des villes lumineuses et des montagnes
-            majestueuses vous attendent.
-          </p>
-          <a href="#destinations" class="btn">Voir nos offres</a>
-          <p id="vol" class="vol" role="status"></p>
-        </div>
-
-        <div class="globe">
-          <canvas aria-hidden="true"></canvas>
-          <canvas aria-hidden="true"></canvas>
-          <button type="button" data-ville="paris"><span>Paris</span></button>
-          <button type="button" data-ville="tokyo"><span>Tokyo</span></button>
-          <button type="button" data-ville="marrakech"><span>Marrakech</span></button>
-          <button type="button" data-ville="maurice"><span>Maurice</span></button>
-        </div>
-      </section>
-
-      <section class="destinations" id="destinations">
-        <h2>Destinations populaires</h2>
-        <div class="cartes">
-          <article class="carte">
-            <img src="./paris.jpg" alt="Paris" loading="lazy" />
-            <div class="carte-texte">
-              <h3>Paris</h3>
-              <p>La ville de l’amour et de la lumière.</p>
-              <button type="button" data-ville="paris">Y aller sur le globe</button>
-            </div>
-          </article>
-          <article class="carte">
-            <img src="./tokyo.jpg" alt="Tokyo" loading="lazy" />
-            <div class="carte-texte">
-              <h3>Tokyo</h3>
-              <p>Une fusion parfaite entre tradition et modernité.</p>
-              <button type="button" data-ville="tokyo">Y aller sur le globe</button>
-            </div>
-          </article>
-          <article class="carte">
-            <img src="./marrakech.jpg" alt="Marrakech" loading="lazy" />
-            <div class="carte-texte">
-              <h3>Marrakech</h3>
-              <p>Couleurs, épices et ambiance envoûtante.</p>
-              <button type="button" data-ville="marrakech">Y aller sur le globe</button>
-            </div>
-          </article>
-          <article class="carte">
-            <img src="./maurice.webp" alt="Maurice" loading="lazy" />
-            <div class="carte-texte">
-              <h3>Maurice</h3>
-              <p>Plages, culture et vie urbaine dynamique.</p>
-              <button type="button" data-ville="maurice">Y aller sur le globe</button>
-            </div>
-          </article>
-        </div>
-      </section>
-    </main>
-
-    <footer id="contact">
-      <p>© 2025 Explore le Monde — Votre partenaire d’aventures</p>
-    </footer>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
