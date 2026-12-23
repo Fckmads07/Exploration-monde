@@ -67,7 +67,7 @@ export function App() {
     const cadrer = () => {
       const l = innerWidth, h = innerHeight
       if (integre) g.taille(l, h, { x: l / 2, y: h / 2, r: Math.min(l, h) * 0.36 })
-      else if (l >= 900) { const x = (l - 440) / 2; g.taille(l, h, { x, y: h * 0.49, r: Math.min(x * 0.74, h * 0.335) }) }
+      else if (l >= 900) { const x = (l - 440) / 2; g.taille(l, h, { x, y: h * 0.465, r: Math.min(x * 0.74, h * 0.315) }) }
       else g.taille(l, h, { x: l / 2, y: 76 + h * 0.22, r: Math.min(l * 0.37, h * 0.195) })
     }
     cadrer()
